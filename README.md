@@ -98,3 +98,15 @@ api-testing/
 ## License
 
 MIT — use for any personal or commercial project.
+
+## Get the Premium Version
+
+**$14** — Full-Stack Testing Toolkit (Premium)
+
+The premium version includes everything in the free tier plus:
+
+- ✅ **Priority support** — Get direct help when you're stuck
+- ✅ **Lifetime updates** — All future improvements, free forever
+- ✅ **Example configurations** — Complete CI/CD pipeline setups, cross-browser test matrices, code coverage thresholds, and Slack/Discord notification integrations
+
+[🛒 Buy on Gumroad →](https://gum.co/full-stack-testing-toolkit)
